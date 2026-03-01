@@ -1,0 +1,10 @@
+/.ipynb_checkpoints
+/.vscode
+/.idea
+/.pytest_cache
+/.mypy_cache   
+/__pycache__
+/.env
+/.env.*
+/venv
+/ENV        
